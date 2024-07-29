@@ -1,3 +1,3 @@
-**DataStart.llc.**
-**Winchester 919 Boulevard 777, Silicon Valley, California, Us.**
-**Copyright 2024.**
+**DataStart LLC.**
+Winchester 919 Boulevard 777, Silicon Valley, California, Us.
+Copyright 2024.
