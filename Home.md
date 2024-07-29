@@ -4,8 +4,8 @@ This is a space for practicing Wikis!!!
 
 Specifically, you will find documentation, road maps, and designs about AppBar.
 
-* About AppBar 
-* This is my second link: 
+* About [AppBar](AppBar) 
+* Author - Biography 
 > * This is my third link: 
 
 `This code `
