@@ -1,4 +1,4 @@
-## Welcome to the AppBar 
+##  AppBar Index
 Wiki!
 
 This is a space for practicing Wikis!!!  
