@@ -1,6 +1,7 @@
-* Welcome to the AppBar wiki!
+## Welcome to the AppBar wiki!
 
-This a space for practicing Wikis!!!
+This is a space for practicing Wikis!!!
+Specifically, you will find documentation, road maps, and designs about AppBar.
 
 * About AppBar link: 
 * This is my second link: 
